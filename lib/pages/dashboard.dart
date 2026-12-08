@@ -30,7 +30,7 @@ class _DashboardState extends State<Dashboard> {
               ElevatedButton(
                 style: ElevatedButton.styleFrom(
                   backgroundColor: Colors.amber,
-                  minimumSize: Size(200, 60),
+                  minimumSize: Size(150, 60),
                   textStyle: TextStyle(fontSize: 30),
                 ),
                 onPressed: () {
@@ -44,7 +44,7 @@ class _DashboardState extends State<Dashboard> {
               ),
               ElevatedButton(
                 style: ElevatedButton.styleFrom(
-                  minimumSize: Size(200, 60),
+                  minimumSize: Size(150, 60),
                   backgroundColor: Colors.amber,
                   textStyle: TextStyle(fontSize: 30),
                 ),
@@ -70,7 +70,9 @@ class _DashboardState extends State<Dashboard> {
             _gap,
             ElevatedButton(
               onPressed: () {
-                dashboardViewmodel.clearGame();
+                setState(() {
+                  dashboardViewmodel.clearGame();
+                });
               },
               child: Text("Try again", style: TextStyle(fontSize: 20)),
             ),
