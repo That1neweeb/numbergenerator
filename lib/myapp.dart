@@ -6,6 +6,6 @@ class Myapp extends StatelessWidget {
 
   @override
   Widget build(BuildContext context) {
-    return MaterialApp(home: Dashboard());
+    return MaterialApp(debugShowCheckedModeBanner: false, home: Dashboard());
   }
 }
